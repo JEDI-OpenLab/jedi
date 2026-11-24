@@ -121,7 +121,7 @@ export const projets: Projet[] = [
 		nom: 'La Rentrée dont vous êtes le héros',
 		url: 'https://jedi-openlab.github.io/autoformation-nouveaux-mcf/',
 		famille: 'jeux',
-		statut: 'conception',
+		statut: 'publie',
 		ligne: 'Autoformation des nouveaux maîtres de conférences',
 		desc: 'Un module d’autoformation narratif pour accompagner les nouveaux maîtres de conférences dans leur prise de fonction pédagogique, sous la forme d’un livre dont vous êtes le héros.',
 	},
