@@ -2,7 +2,7 @@
 // Pour ajouter un projet : une entrée de plus dans `projets`, rien d'autre à toucher.
 
 export type Famille = 'jeux' | 'guides' | 'outils' | 'recherche';
-export type Statut = 'conception' | 'publie' | 'livre' | 'demonstrateur';
+export type Statut = 'conception' | 'experimentation' | 'publie' | 'livre' | 'demonstrateur';
 
 export const familles: Record<Famille, { label: string; court: string; desc: string }> = {
 	jeux: { label: 'Jeux & récits', court: 'Jeux & récits', desc: 'Apprendre en jouant un rôle.' },
@@ -13,6 +13,7 @@ export const familles: Record<Famille, { label: string; court: string; desc: str
 
 export const statuts: Record<Statut, string> = {
 	conception: 'En conception',
+	experimentation: 'En expérimentation',
 	publie: 'Publié',
 	livre: 'Livré',
 	demonstrateur: 'Démonstrateur',
@@ -33,6 +34,18 @@ export interface Projet {
 
 export const projets: Projet[] = [
 	{
+		nom: 'Veiller et contredire',
+		url: 'https://jedi-openlab.github.io/veille-agentique/',
+		famille: 'recherche',
+		statut: 'experimentation',
+		ligne: 'Une veille pédagogique par des agents d’IA qui se contredisent',
+		desc: 'Cinq agents d’IA lisent l’actualité pédagogique, vérifient, écrivent et se contestent, avec des modèles servis par ILaaS et Albert. Une équipe d’agents qui se contredisent produit-elle une veille assez fiable et utile pour des enseignants ? Le dispositif est en service, un seul passage complet a eu lieu, sans évaluation humaine : le site montre un début, pas des résultats.',
+		etabli: {
+			texte: 'Cinq agents d’IA lisent l’actualité pédagogique, vérifient, écrivent et se contestent. Peut-on faire confiance à ce qu’ils publient ?',
+			action: 'Voir l’expérimentation',
+		},
+	},
+	{
 		nom: 'Copie conforme ?',
 		url: 'https://jedi-openlab.github.io/copie-conforme/',
 		famille: 'jeux',
@@ -51,11 +64,6 @@ export const projets: Projet[] = [
 		statut: 'publie',
 		ligne: 'Étude de cas relue phase par phase, avec gabarits',
 		desc: 'Comment personnaliser la remédiation pour chaque élève quand le temps de correction la rend impraticable ? Une relecture ADDIE d’un retour d’expérience réel, pour en tirer une démarche réutilisable dans toute discipline où les élèves produisent un écrit évalué sur critères.',
-		etabli: {
-			texte: 'Un retour d’expérience réel, relu phase par phase, pour personnaliser la remédiation avec l’IA.',
-			action: 'Lire le cas',
-			mention: 'Publié récemment',
-		},
 	},
 	{
 		nom: 'Dire et taire',
