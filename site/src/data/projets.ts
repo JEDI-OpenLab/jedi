@@ -69,7 +69,7 @@ export const projets: Projet[] = [
 		nom: 'Dire et taire',
 		url: 'https://jedi-openlab.github.io/dire-et-taire/',
 		famille: 'recherche',
-		statut: 'conception',
+		statut: 'experimentation',
 		ligne: 'Quarante agents génératifs et la spirale du silence',
 		desc: 'Un village de quarante agents génératifs, une thèse d’historien qui y circule, et une question simple à poser, difficile à trancher : quand un agent se tait, qui se tait ? Un laboratoire en sciences de l’information et de la communication pour observer ce qui ne circule pas.',
 		etabli: {
