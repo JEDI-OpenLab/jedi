@@ -64,7 +64,7 @@ const stats = [
 				{
 					etabli.map((p) => (
 						<li data-famille={p.famille}>
-							<a href={p.url} target="_blank" rel="noopener">
+							<a href={p.etabli?.href ?? p.url} target="_blank" rel="noopener">
 								<span class="fam">{familles[p.famille].label}</span>
 								<strong>{p.nom}</strong>
 								<span class="jedi-statut" data-statut={p.statut}>

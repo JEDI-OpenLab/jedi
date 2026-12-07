@@ -66,6 +66,9 @@
 .jedi-statut[data-statut='conception']::before {
 	background: var(--jedi-conception);
 }
+.jedi-statut[data-statut='beta']::before {
+	background: var(--jedi-outils);
+}
 .jedi-statut[data-statut='experimentation']::before {
 	background: var(--jedi-guides);
 }

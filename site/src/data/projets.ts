@@ -2,7 +2,7 @@
 // Pour ajouter un projet : une entrée de plus dans `projets`, rien d'autre à toucher.
 
 export type Famille = 'jeux' | 'guides' | 'outils' | 'recherche';
-export type Statut = 'conception' | 'experimentation' | 'publie' | 'livre' | 'demonstrateur';
+export type Statut = 'conception' | 'beta' | 'experimentation' | 'publie' | 'livre' | 'demonstrateur';
 
 export const familles: Record<Famille, { label: string; court: string; desc: string }> = {
 	jeux: { label: 'Jeux & récits', court: 'Jeux & récits', desc: 'Apprendre en jouant un rôle.' },
@@ -13,6 +13,7 @@ export const familles: Record<Famille, { label: string; court: string; desc: str
 
 export const statuts: Record<Statut, string> = {
 	conception: 'En conception',
+	beta: 'En bêta',
 	experimentation: 'En expérimentation',
 	publie: 'Publié',
 	livre: 'Livré',
@@ -29,7 +30,7 @@ export interface Projet {
 	/** Présentation complète, pour la page Projets */
 	desc: string;
 	/** Mis en avant dans « Sur l'établi » (trois au plus) */
-	etabli?: { texte: string; action: string; mention?: string };
+	etabli?: { texte: string; action: string; mention?: string; href?: string };
 }
 
 export const projets: Projet[] = [
@@ -49,12 +50,13 @@ export const projets: Projet[] = [
 		nom: 'Copie conforme ?',
 		url: 'https://jedi-openlab.github.io/copie-conforme/',
 		famille: 'jeux',
-		statut: 'conception',
-		ligne: 'Serious game d’autoformation : une enquête sur une réponse d’IA',
-		desc: 'Un serious game d’autoformation pour les enseignants du supérieur, jouable dans le navigateur puis sur Moodle, conçu et documenté en ressource éducative libre. La copie n° 17 prend la parole, et l’une de ses références n’existe pas.',
+		statut: 'beta',
+		ligne: 'Serious game d’autoformation : une enquête sur une réponse d’IA, jouable en bêta',
+		desc: 'Un serious game d’autoformation pour les enseignants du supérieur, jouable dans le navigateur puis sur Moodle, conçu et documenté en ressource éducative libre. La copie n° 17 prend la parole, et l’une de ses références n’existe pas. Une version bêta est déjà jouable en ligne.',
 		etabli: {
 			texte: 'La copie n° 17 arrive sur Moodle, impeccable. Puis elle prend la parole, et l’une de ses références n’existe pas.',
-			action: 'Suivre la conception',
+			action: 'Tester la version bêta',
+			href: 'https://jedi-openlab.github.io/copie-conforme/jouer/',
 		},
 	},
 	{
